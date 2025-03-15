@@ -25,3 +25,22 @@ int delay = 500; // in ms
 ```
 
 I'm pretty sure you know what these mean, but if you don't know well, please learn English.
+
+### Second method (change config.json)
+> [!NOTE]
+> This method only works for now in beta releases.
+
+When you download UsernameGrabber-Beta, you get this file structure:
+```
+|--libs
+|   |--parson.c
+|   |--parson.h
+|--config.json
+|--usrnamegrabber.cxx
+
+```
+
+What is gonna interest us here is the config.json file, inside this file, you should find default values:
+```json
+{"delay":450,"username_length":4}
+```
