@@ -44,3 +44,14 @@ What is gonna interest us here is the config.json file, inside this file, you sh
 ```json
 {"delay":450,"username_length":4}
 ```
+> [!NOTE]
+> The delay is in milliseconds.
+
+That means you can change the options to whatever you want! (For the delay there's a limit)\
+Also make sure to select the "5 - Load from JSON option" or else it will load default config.
+
+### Third method (custom mode)
+> [!NOTE]
+> For now, custom mode can only change the delay.
+
+This method is simple, just select the "4 - Custom Mode" option and enter the delay in milliseconds.
